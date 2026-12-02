@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/como-pedir-teste-iptv-gratis.webp";
+import imgPost1 from "@/assets/blog/gerador-teste-iptv.webp";
+import imgPost2 from "@/assets/blog/teste-iptv-24-horas.webp";
+import imgPost3 from "@/assets/blog/teste-iptv-5-horas-o-que-testar.webp";
+import imgPost4 from "@/assets/blog/teste-iptv-gratis-e-seguro.webp";
+import imgPost5 from "@/assets/blog/teste-iptv-gratis-no-celular.webp";
+import imgPost6 from "@/assets/blog/teste-iptv-gratis-sem-cartao.webp";
+import imgPost7 from "@/assets/blog/teste-iptv-gratis-travando.webp";
+import imgPost8 from "@/assets/blog/teste-iptv-na-smart-tv.webp";
+import imgPost9 from "@/assets/blog/teste-iptv-smarters-ou-xciptv.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgGuiaIptv,
+  "image": imgPost0,
   "slug": "como-pedir-teste-iptv-gratis",
   "title": "Como pedir teste IPTV grátis: guia passo a passo",
   "seoTitle": "Como pedir teste IPTV grátis: guia passo a passo | Blog Teste IPTV Grátis",
@@ -87,7 +86,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost1,
   "slug": "gerador-teste-iptv",
   "title": "Gerador teste IPTV: como funciona e o que evitar",
   "seoTitle": "Gerador teste IPTV: como funciona e o que evitar | Blog Teste IPTV Grátis",
@@ -181,7 +180,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgGuiaIptv,
+  "image": imgPost2,
   "slug": "teste-iptv-24-horas",
   "title": "Teste IPTV grátis 24 horas: quando vale a pena?",
   "seoTitle": "Teste IPTV grátis 24 horas: quando vale a pena? | Blog Teste IPTV Grátis",
@@ -273,7 +272,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgGuiaIptv,
+  "image": imgPost3,
   "slug": "teste-iptv-5-horas-o-que-testar",
   "title": "Teste IPTV 5 horas: o que testar em cada hora",
   "seoTitle": "Teste IPTV 5 horas: o que testar em cada hora | Blog Teste IPTV Grátis",
@@ -360,7 +359,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvLegal,
+  "image": imgPost4,
   "slug": "teste-iptv-gratis-e-seguro",
   "title": "Teste IPTV grátis é seguro?",
   "seoTitle": "Teste IPTV grátis é seguro? | Blog Teste IPTV Grátis",
@@ -443,7 +442,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost5,
   "slug": "teste-iptv-gratis-no-celular",
   "title": "Teste IPTV grátis no celular: Android e iPhone",
   "seoTitle": "Teste IPTV grátis no celular: Android e iPhone | Blog Teste IPTV Grátis",
@@ -522,7 +521,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost6,
   "slug": "teste-iptv-gratis-sem-cartao",
   "title": "Teste IPTV grátis sem cartão: como funciona",
   "seoTitle": "Teste IPTV grátis sem cartão: como funciona | Blog Teste IPTV Grátis",
@@ -606,7 +605,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSemTravar,
+  "image": imgPost7,
   "slug": "teste-iptv-gratis-travando",
   "title": "Teste IPTV grátis travando? O que verificar",
   "seoTitle": "Teste IPTV grátis travando? O que verificar | Blog Teste IPTV Grátis",
@@ -693,7 +692,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost8,
   "slug": "teste-iptv-na-smart-tv",
   "title": "Teste IPTV na Smart TV: guia por marca e modelo",
   "seoTitle": "Teste IPTV na Smart TV: guia por marca e modelo | Blog Teste IPTV Grátis",
@@ -785,7 +784,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost9,
   "slug": "teste-iptv-smarters-ou-xciptv",
   "title": "Teste IPTV Smarters ou XCIPTV: qual app escolher?",
   "seoTitle": "Teste IPTV Smarters ou XCIPTV: qual app escolher? | Blog Teste IPTV Grátis",
