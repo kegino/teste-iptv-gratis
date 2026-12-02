@@ -44,24 +44,24 @@
 }
 
 :root {
-  --radius: 0.875rem;
+  --radius: 0.625rem;
 
-  --background: oklch(0.14 0.03 165);
+  --background: oklch(0.14 0.016 165);
   --foreground: oklch(0.96 0.01 85);
 
-  --card: oklch(0.19 0.035 165);
+  --card: oklch(0.19 0.016 165);
   --card-foreground: oklch(0.96 0.01 85);
 
-  --popover: oklch(0.17 0.035 165);
+  --popover: oklch(0.17 0.016 165);
   --popover-foreground: oklch(0.96 0.01 85);
 
   --primary: oklch(0.76 0.16 158);
   --primary-foreground: oklch(0.13 0.03 165);
 
-  --secondary: oklch(0.26 0.04 170);
+  --secondary: oklch(0.26 0.016 170);
   --secondary-foreground: oklch(0.96 0.01 85);
 
-  --muted: oklch(0.22 0.03 168);
+  --muted: oklch(0.22 0.016 168);
   --muted-foreground: oklch(0.75 0.03 168);
 
   --accent: oklch(0.75 0.13 198);

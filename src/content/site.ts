@@ -6,8 +6,8 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://testeiptvgratis.site",
   "brandName": "Teste IPTV Grátis",
   "shortName": "TesteIPTVGrátis",
-  "tagline": "Teste IPTV grátis por 5 horas sem cartão — 35.000+ canais em 4K",
-  "homeTitle": "Teste IPTV Grátis 5 Horas sem Cartão — 35.000+ Canais em 4K",
+  "tagline": "Teste IPTV grátis por 5 horas sem cartão, 35.000+ canais em 4K",
+  "homeTitle": "Teste IPTV Grátis 5 Horas sem Cartão, 35.000+ Canais em 4K",
   "homeDescription": "Peça seu teste IPTV grátis de 5 horas sem cartão de crédito. Ativação pelo WhatsApp em minutos com canais, filmes, séries e futebol em 4K antes de assinar.",
   "themeColor": "#041612",
   "layoutVariant": "centered",
@@ -21,7 +21,7 @@ export const SITE: SiteConfig = {
   "heroLead": "Avalie canais ao vivo, filmes, séries e jogos em 4K direto na sua TV ou celular. Sem cadastro de cartão, sem cobrança automática e com planos a partir de R$35 após o teste.",
   "heroPrimaryCta": "Pedir Teste Grátis Agora",
   "heroSecondaryCta": "Ver Planos após Teste",
-  "heroAlt": "Sala de cinema escura com transmissão 4K ao vivo — Teste IPTV Grátis",
+  "heroAlt": "Sala de cinema escura com transmissão 4K ao vivo, Teste IPTV Grátis",
   "heroSpecs": [
     {
       "label": "Duração do teste",
@@ -194,7 +194,7 @@ export const SITE: SiteConfig = {
     {
       "n": "03",
       "title": "Insira os dados Xtream",
-      "desc": "Digite URL, usuário e senha exatamente como enviados — sem espaços extras."
+      "desc": "Digite URL, usuário e senha exatamente como enviados, sem espaços extras."
     },
     {
       "n": "04",
