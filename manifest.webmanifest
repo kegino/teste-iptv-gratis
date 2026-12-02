@@ -1,0 +1,11 @@
+{
+  "name": "TesteIPTVGrátis — Teste IPTV Grátis 5 Horas",
+  "short_name": "TesteIPTVGrátis",
+  "description": "Teste IPTV grátis por 5 horas, sem cartão, com ativação pelo WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#022c22",
+  "theme_color": "#022c22",
+  "lang": "pt-BR",
+  "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
