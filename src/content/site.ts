@@ -137,7 +137,7 @@ export const SITE: SiteConfig = {
       "name": "Trimestral",
       "price": "R$100",
       "period": "3 meses de acesso",
-      "note": "Equivale a R$30,00/mês",
+      "note": "Equivale a R$33,33/mês",
       "keyword": "Plano Trimestral Teste IPTV Grátis",
       "featured": false
     },
