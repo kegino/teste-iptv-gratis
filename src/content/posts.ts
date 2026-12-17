@@ -65,7 +65,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Erros comuns — e como evitar",
       "paragraphs": [
         "O erro mais comum é pedir o teste e deixar para instalar o app depois: metade do tempo some com instalação e configuração. O segundo é testar só de madrugada, quando a rede está vazia, e se surpreender depois no horário de pico. O terceiro é julgar o serviço por um único canal que estava fora do ar naquele momento — teste vários. Por fim, não caia na armadilha do gerador teste IPTV: sites que prometem login automático geralmente pedem dados pessoais ou empurram downloads duvidosos. O caminho seguro é o teste com atendimento, como explicado no artigo sobre gerador teste IPTV.",
-        "Se o teste aprovar, o próximo passo é simples: escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — em Planos. Se não aprovar, o teste expira sozinho, sem cobrança. De um jeito ou de outro, você decide com base no que viu na sua tela, não numa promessa."
+        "Se o teste aprovar, o próximo passo é simples: escolha um plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 — em Planos. Se não aprovar, o teste expira sozinho, sem cobrança. De um jeito ou de outro, você decide com base no que viu na sua tela, não numa promessa."
       ],
       "bullets": []
     }
@@ -233,7 +233,7 @@ export const POSTS: BlogPost[] = [
       "heading": "O que avaliar em cada dia e horário",
       "paragraphs": [
         "Monte um roteiro por horário: de manhã, teste os canais de notícia e o tempo de abertura; à tarde, filmes e séries; à noite, no horário de pico, teste o ao vivo e os canais de esporte. Anote o que observou em cada horário — travamento às 21h e fluidez às 10h contam histórias diferentes sobre a sua internet e o serviço.",
-        "Se algo falhar, fale no WhatsApp durante o teste: suporte que responde rápido no teste é um bom sinal do suporte depois da assinatura. E se o teste aprovar, os planos são Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, em Planos."
+        "Se algo falhar, fale no WhatsApp durante o teste: suporte que responde rápido no teste é um bom sinal do suporte depois da assinatura. E se o teste aprovar, os planos são Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, em Planos."
       ],
       "bullets": []
     },
@@ -320,7 +320,7 @@ export const POSTS: BlogPost[] = [
       "id": "decisao",
       "heading": "Depois das 4 horas: como decidir",
       "paragraphs": [
-        "Com o roteiro cumprido, a decisão é simples: o serviço funcionou bem nos seus canais, no seu aparelho e no seu horário? Se sim, escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — em Planos. Se não, o teste expira sozinho, sem cobrança, e você decide com base no que viu — não numa promessa."
+        "Com o roteiro cumprido, a decisão é simples: o serviço funcionou bem nos seus canais, no seu aparelho e no seu horário? Se sim, escolha um plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 — em Planos. Se não, o teste expira sozinho, sem cobrança, e você decide com base no que viu — não numa promessa."
       ],
       "bullets": []
     },
@@ -653,7 +653,7 @@ export const POSTS: BlogPost[] = [
       "id": "suporte",
       "heading": "Quando chamar o suporte no WhatsApp",
       "paragraphs": [
-        "Se você já testou internet, Wi-Fi, aparelho e dois horários e o problema continua, fale no WhatsApp durante o teste: informe o aparelho, o app, o que já testou e desde quando o problema acontece. O suporte responde e ajuda a diagnosticar — e a qualidade dessa resposta também faz parte da avaliação. Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, em Planos."
+        "Se você já testou internet, Wi-Fi, aparelho e dois horários e o problema continua, fale no WhatsApp durante o teste: informe o aparelho, o app, o que já testou e desde quando o problema acontece. O suporte responde e ajuda a diagnosticar — e a qualidade dessa resposta também faz parte da avaliação. Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, em Planos."
       ],
       "bullets": []
     },

@@ -135,7 +135,7 @@ export const SITE: SiteConfig = {
     {
       "id": "trimestral",
       "name": "Trimestral",
-      "price": "R$90",
+      "price": "R$100",
       "period": "3 meses de acesso",
       "note": "Equivale a R$30,00/mês",
       "keyword": "Plano Trimestral Teste IPTV Grátis",
@@ -153,9 +153,9 @@ export const SITE: SiteConfig = {
     {
       "id": "anual",
       "name": "Anual",
-      "price": "R$280",
+      "price": "R$300",
       "period": "12 meses de acesso",
-      "note": "Equivale a R$23,33/mês",
+      "note": "Equivale a R$25,00/mês",
       "keyword": "Plano Anual Teste IPTV Grátis",
       "featured": true,
       "badge": "Melhor Custo"
@@ -237,7 +237,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "O que acontece quando o teste de 4 horas termina?",
-      "a": "O login expira automaticamente. Se quiser continuar, basta chamar no WhatsApp e escolher entre os planos Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280)."
+      "a": "O login expira automaticamente. Se quiser continuar, basta chamar no WhatsApp e escolher entre os planos Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300)."
     },
     {
       "q": "Quantas telas funcionam na assinatura?",
