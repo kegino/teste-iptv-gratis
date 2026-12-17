@@ -6,9 +6,9 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://testeiptvgratis.site",
   "brandName": "Teste IPTV Grátis",
   "shortName": "TesteIPTVGrátis",
-  "tagline": "Teste IPTV grátis por 5 horas sem cartão, 35.000+ canais em 4K",
-  "homeTitle": "Teste IPTV Grátis 5 Horas sem Cartão, 35.000+ Canais em 4K",
-  "homeDescription": "Peça seu teste IPTV grátis de 5 horas sem cartão de crédito. Ativação pelo WhatsApp em minutos com canais, filmes, séries e futebol em 4K antes de assinar.",
+  "tagline": "Teste IPTV grátis por 4 horas sem cartão, 35.000+ canais em 4K",
+  "homeTitle": "Teste IPTV Grátis 4 Horas sem Cartão, 35.000+ Canais em 4K",
+  "homeDescription": "Peça seu teste IPTV grátis de 4 horas sem cartão de crédito. Ativação pelo WhatsApp em minutos com canais, filmes, séries e futebol em 4K antes de assinar.",
   "themeColor": "#041612",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -16,7 +16,7 @@ export const SITE: SiteConfig = {
   "whatsappDefaultKeyword": "teste iptv grátis",
   "heroBadge": "Liberação em minutos • Sem cartão de crédito",
   "heroTitleStart": "Teste IPTV Grátis por",
-  "heroTitleHighlight": "5 horas completas",
+  "heroTitleHighlight": "4 horas completas",
   "heroTitleEnd": "antes de pagar qualquer plano",
   "heroLead": "Avalie canais ao vivo, filmes, séries e jogos em 4K direto na sua TV ou celular. Sem cadastro de cartão, sem cobrança automática e com planos a partir de R$35 após o teste.",
   "heroPrimaryCta": "Pedir Teste Grátis Agora",
@@ -25,7 +25,7 @@ export const SITE: SiteConfig = {
   "heroSpecs": [
     {
       "label": "Duração do teste",
-      "value": "5 Horas",
+      "value": "4 Horas",
       "detail": "Acesso completo sem cartão"
     },
     {
@@ -49,17 +49,17 @@ export const SITE: SiteConfig = {
   "benefitsEyebrow": "Por que testar conosco",
   "benefitsTitleStart": "Valide tudo antes de",
   "benefitsTitleHighlight": "gastar um centavo",
-  "benefitsDescription": "Diferente de listas que prometem sem mostrar, você prova estabilidade, qualidade 4K e suporte real nas suas 5 horas gratuitas.",
+  "benefitsDescription": "Diferente de listas que prometem sem mostrar, você prova estabilidade, qualidade 4K e suporte real nas suas 4 horas gratuitas.",
   "benefits": [
     {
       "icon": "clock",
-      "title": "5 horas de acesso real",
+      "title": "4 horas de acesso real",
       "desc": "Tempo ideal para testar seus canais favoritos, filmes em 4K e até uma partida ao vivo no horário de pico."
     },
     {
       "icon": "shield",
       "title": "Zero cartão ou cobrança",
-      "desc": "Quando as 5 horas terminam, o teste expira sozinho. Não existe renovação nem cobrança automática."
+      "desc": "Quando as 4 horas terminam, o teste expira sozinho. Não existe renovação nem cobrança automática."
     },
     {
       "icon": "zap",
@@ -82,7 +82,7 @@ export const SITE: SiteConfig = {
       "desc": "Nosso time envia os dados e acompanha você no WhatsApp até o aplicativo carregar todos os canais."
     }
   ],
-  "nicheEyebrow": "Checklist das 5 horas",
+  "nicheEyebrow": "Checklist das 4 horas",
   "nicheTitle": "O que avaliar durante o seu teste IPTV grátis",
   "nicheDescription": "Siga estes 4 critérios práticos enquanto testa para ter certeza de que a lista atende sua internet e sua TV.",
   "nicheCards": [
@@ -176,7 +176,7 @@ export const SITE: SiteConfig = {
     },
     {
       "n": "03",
-      "title": "Assista por 5 horas",
+      "title": "Assista por 4 horas",
       "desc": "Valide canais, filmes e esportes ao vivo; se aprovar, escolha o plano que preferir."
     }
   ],
@@ -199,7 +199,7 @@ export const SITE: SiteConfig = {
     {
       "n": "04",
       "title": "Avalie canais e 4K",
-      "desc": "Teste seus canais preferidos, filmes em 4K e transmissões ao vivo por 5 horas."
+      "desc": "Teste seus canais preferidos, filmes em 4K e transmissões ao vivo por 4 horas."
     },
     {
       "n": "05",
@@ -213,7 +213,7 @@ export const SITE: SiteConfig = {
     }
   ],
   "ctaTitleStart": "Peça agora seu",
-  "ctaTitleHighlight": "teste grátis de 5 horas",
+  "ctaTitleHighlight": "teste grátis de 4 horas",
   "ctaDescription": "Sem compromisso, sem cartão e com suporte humano do início ao fim no WhatsApp.",
   "ctaPrimaryLabel": "Liberar Teste Grátis",
   "ctaSecondaryLabel": "Conhecer Planos",
@@ -221,11 +221,11 @@ export const SITE: SiteConfig = {
   "homeFaq": [
     {
       "q": "O teste IPTV grátis dura quanto tempo?",
-      "a": "O acesso de teste dura 5 horas completas a partir da liberação, tempo suficiente para avaliar canais ao vivo, filmes, séries e qualidade 4K."
+      "a": "O acesso de teste dura 4 horas completas a partir da liberação, tempo suficiente para avaliar canais ao vivo, filmes, séries e qualidade 4K."
     },
     {
       "q": "Precisa cadastrar cartão de crédito para testar?",
-      "a": "Não. Você solicita direto pelo WhatsApp sem informar cartão, CPF ou dados bancários. Quando as 5 horas acabam, nada é cobrado."
+      "a": "Não. Você solicita direto pelo WhatsApp sem informar cartão, CPF ou dados bancários. Quando as 4 horas acabam, nada é cobrado."
     },
     {
       "q": "Em quais aparelhos posso usar o teste grátis?",
@@ -236,7 +236,7 @@ export const SITE: SiteConfig = {
       "a": "Você recebe acesso ao mesmo catálogo dos planos pagos: mais de 35.000 canais ao vivo, filmes, séries, esportes, infantis e opções em 4K."
     },
     {
-      "q": "O que acontece quando o teste de 5 horas termina?",
+      "q": "O que acontece quando o teste de 4 horas termina?",
       "a": "O login expira automaticamente. Se quiser continuar, basta chamar no WhatsApp e escolher entre os planos Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280)."
     },
     {
@@ -262,12 +262,12 @@ export const SITE: SiteConfig = {
       "a": "Sim. Se tiver dificuldade no app, nosso time orienta passo a passo pelo WhatsApp."
     }
   ],
-  "testeEyebrow": "Teste Grátis 5 Horas",
+  "testeEyebrow": "Teste Grátis 4 Horas",
   "testeTitleStart": "Teste completo por",
-  "testeTitleHighlight": "5 horas sem pagar nada",
+  "testeTitleHighlight": "4 horas sem pagar nada",
   "testeDescription": "Receba seu login temporário pelo WhatsApp, configure em minutos e comprove a estabilidade antes de assinar.",
   "testeIncludes": [
-    "5 horas completas de acesso ao catálogo completo",
+    "4 horas completas de acesso ao catálogo completo",
     "Sem cadastro de cartão e sem cobrança automática",
     "35.000+ canais ao vivo, filmes, séries e esportes",
     "Qualidade 4K, Full HD, HD e SD com codec H265",
@@ -277,95 +277,76 @@ export const SITE: SiteConfig = {
   "testeSteps": [
     "Clique em Solicitar Teste Grátis e envie qual dispositivo você vai utilizar.",
     "Receba no WhatsApp os dados Xtream/M3U e o guia rápido do aplicativo.",
-    "Assista por 5 horas e decida com tranquilidade se quer assinar um plano."
+    "Assista por 4 horas e decida com tranquilidade se quer assinar um plano."
   ],
-  "footerSummary": "Teste IPTV Grátis oferece avaliação gratuita de 5 horas sem cartão, com mais de 35.000 canais, filmes e séries em 4K e suporte humano diário via WhatsApp.",
+  "footerSummary": "Teste IPTV Grátis oferece avaliação gratuita de 4 horas sem cartão, com mais de 35.000 canais, filmes e séries em 4K e suporte humano diário via WhatsApp.",
   "legalNotice": "IPTV é uma tecnologia legítima de transmissão de mídia pela internet. O teste gratuito serve para validar compatibilidade e qualidade antes da assinatura.",
   "extraPages": [
     {
       "slug": "teste-iptv-24-horas",
-      "label": "Teste Iptv 24 Horas",
-      "title": "Teste IPTV 24 horas, 5 horas ou 72 horas?",
-      "seoTitle": "Teste IPTV 24 horas, 5 horas ou 72 horas? | Teste IPTV Grátis",
-      "description": "Compare teste IPTV 24 horas, 5 horas e 72 horas: quando cada duração vale a pena, o que avaliar em cada uma e como pedir a extensão no WhatsApp.",
-      "lead": "Mais tempo de teste nem sempre significa decisão melhor. Compare as três durações e escolha a que combina com o que você precisa avaliar — sem canibalizar a escolha mais comum, o teste de 5 horas.",
-      "keyword": "teste iptv 24 horas",
+      "label": "Teste IPTV 4 Horas (Por que não existe 24h)",
+      "title": "Teste IPTV 24 horas existe? Conheça o teste oficial de 4 horas",
+      "seoTitle": "Teste IPTV 24 Horas Existe? Veja Nosso Teste Grátis Real de 4 Horas",
+      "description": "Procurando teste IPTV 24 horas? Entenda por que servidores estáveis liberam 4 horas completas sem cartão e peça seu teste real de 4h agora.",
+      "lead": "Muitos anúncios prometem teste de 24 horas, mas entregam listas bloqueadas ou travadas. Nosso teste gratuito oficial tem duração real de 4 horas completas, com todo o catálogo liberado e sem cartão de crédito.",
+      "keyword": "teste iptv 4 horas",
       "blocks": [
         {
-          "heading": "Quando 5 horas bastam",
+          "heading": "Por que o teste oficial é de 4 horas e não 24 horas?",
           "paragraphs": [
-            "Se você assiste sempre no mesmo horário, no mesmo aparelho e com a mesma internet, 5 horas respondem tudo. É o teste padrão da home deste site por esse motivo."
+            "Limitar o teste gratuito a 4 horas evita abuso de robôs e mantém os servidores leves para quem está avaliando o serviço e para os assinantes ativos.",
+            "Quatro horas corridas são suficientes para testar zapping entre canais ao vivo, qualidade 4K H265, guia EPG, filmes sob demanda e uma partida de futebol no horário de pico."
           ],
-          "bullets": []
-        },
-        {
-          "heading": "Quando pedir 24 horas",
-          "paragraphs": [
-            "Se você assiste em horários variados, quer testar na TV e no celular, ou quer pegar um jogo num dia e uma série no outro, 24 horas fazem sentido. Pergunte no WhatsApp se o teste de 24 horas está disponível no momento — O teste grátis dura 5 horas. Confirme no WhatsApp a disponibilidade para o seu aparelho ou modelo."
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Como decidir",
-          "paragraphs": [
-            "Comece pelo teste de 5 horas. Se ele levantar dúvidas que só mais tempo resolve, peça a extensão no WhatsApp antes de assinar qualquer plano.",
-            "Teste IPTV 5 horas • Pedir teste grátis • Artigo: teste 24 horas"
-          ],
-          "bullets": []
-        },
-        {
-          "heading": "Comece pelo teste de 5 horas",
-          "paragraphs": [
-            "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
-            "Pedir teste grátis no WhatsApp →",
-            "Atendimento pelo WhatsApp — sem cadastro com cartão."
-          ],
-          "bullets": []
+          "bullets": [
+            "4 horas corridas de acesso completo para testar canais, filmes e séries",
+            "Liberação sem cartão de crédito e sem cobrança automática ao encerrar",
+            "Suporte humano no WhatsApp para configurar na sua Smart TV, TV Box ou celular"
+          ]
         }
       ],
       "faq": [
         {
-          "q": "Quando 5 horas bastam em Teste IPTV Grátis?",
-          "a": "Se você assiste sempre no mesmo horário, no mesmo aparelho e com a mesma internet, 5 horas respondem tudo. É o teste padrão da home deste site por esse motivo."
+          "q": "Por que o teste grátis dura 4 horas e não 24 horas?",
+          "a": "Limitar o teste gratuito a 4 horas evita abuso de robôs e mantém os servidores leves e sem travamentos para quem está avaliando o serviço e para os assinantes ativos."
         },
         {
-          "q": "Quando pedir 24 horas em Teste IPTV Grátis?",
-          "a": "Se você assiste em horários variados, quer testar na TV e no celular, ou quer pegar um jogo num dia e uma série no outro, 24 horas fazem sentido. Pergunte no WhatsApp se o teste de 24 horas está disponível no momento — O teste grátis dura 5 horas. Confirme no WhatsApp a disponibi"
+          "q": "Em 4 horas dá para testar futebol ao vivo e filmes em 4K?",
+          "a": "Sim. 4 horas cobrem tranquilamente uma partida inteira com pré-jogo, troca de canais em HD/Full HD/4K e filmes ou episódios de séries."
         },
         {
-          "q": "Como decidir em Teste IPTV Grátis?",
-          "a": "Comece pelo teste de 5 horas. Se ele levantar dúvidas que só mais tempo resolve, peça a extensão no WhatsApp antes de assinar qualquer plano."
+          "q": "Preciso informar cartão para liberar o teste de 4 horas?",
+          "a": "Não. Você pede no WhatsApp, recebe os dados de acesso, testa por 4 horas e o acesso encerra automaticamente sem nenhuma cobrança."
         }
       ]
     },
     {
       "slug": "teste-iptv-5-horas",
-      "label": "Teste Iptv 5 Horas",
-      "title": "Teste IPTV 5 horas grátis: o que testar nesse tempo",
-      "seoTitle": "Teste IPTV 5 horas grátis: o que testar nesse tempo | Teste IPTV Grátis",
-      "description": "Teste IPTV 5 horas grátis, sem cartão: roteiro hora a hora do que testar — canais ao vivo, filme em 4K, série, EPG e jogo ao vivo — antes de assinar.",
-      "lead": "Cinco horas é o teste padrão deste site — tempo suficiente para uma avaliação honesta, se você souber o que testar. Esta página é o seu roteiro.",
-      "keyword": "teste iptv 5 horas",
+      "label": "Teste Iptv 4 Horas",
+      "title": "Teste IPTV 4 horas grátis: o que testar nesse tempo",
+      "seoTitle": "Teste IPTV 4 horas grátis: o que testar nesse tempo | Teste IPTV Grátis",
+      "description": "Teste IPTV 4 horas grátis, sem cartão: roteiro hora a hora do que testar — canais ao vivo, filme em 4K, série, EPG e jogo ao vivo — antes de assinar.",
+      "lead": "Quatro horas é o teste padrão deste site — tempo suficiente para uma avaliação honesta, se você souber o que testar. Esta página é o seu roteiro.",
+      "keyword": "teste iptv 4 horas",
       "blocks": [
         {
-          "heading": "Por que 5 horas?",
+          "heading": "Por que 4 horas?",
           "paragraphs": [
-            "Porque é o tempo de uma noite de uso real: dá para assistir ao jornal, a um filme, a uma série e a um trecho de jogo ao vivo. Um teste muito curto só mostra se o app abre; um teste muito longo adia a decisão. Cinco horas equilibram os dois."
+            "Porque é o tempo de uma noite de uso real: dá para assistir ao jornal, a um filme, a uma série e a um trecho de jogo ao vivo. Um teste muito curto só mostra se o app abre; um teste muito longo adia a decisão. Quatro horas equilibram os dois."
           ],
           "bullets": []
         },
         {
-          "heading": "Depois das 5 horas",
+          "heading": "Depois das 4 horas",
           "paragraphs": [
-            "O acesso expira sozinho, sem cobrança. Se gostou, veja os planos. Se precisava de mais tempo, compare em teste IPTV 24 horas vs 5 horas vs 72 horas.",
-            "Pedir o teste de 5 horas • Guia: como pedir teste IPTV grátis"
+            "O acesso expira sozinho, sem cobrança. Se gostou, veja os planos. Se precisava de mais tempo, compare em teste IPTV 24 horas vs 4 horas vs 72 horas.",
+            "Pedir o teste de 4 horas • Guia: como pedir teste IPTV grátis"
           ],
           "bullets": []
         },
         {
           "heading": "Quer testar antes de assinar?",
           "paragraphs": [
-            "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
+            "4 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
             "Pedir teste grátis no WhatsApp →",
             "Atendimento pelo WhatsApp — sem cadastro com cartão."
           ],
@@ -374,16 +355,16 @@ export const SITE: SiteConfig = {
       ],
       "faq": [
         {
-          "q": "Por que 5 horas em Teste IPTV Grátis?",
-          "a": "Porque é o tempo de uma noite de uso real: dá para assistir ao jornal, a um filme, a uma série e a um trecho de jogo ao vivo. Um teste muito curto só mostra se o app abre; um teste muito longo adia a decisão. Cinco horas equilibram os dois."
+          "q": "Por que 4 horas em Teste IPTV Grátis?",
+          "a": "Porque é o tempo de uma noite de uso real: dá para assistir ao jornal, a um filme, a uma série e a um trecho de jogo ao vivo. Um teste muito curto só mostra se o app abre; um teste muito longo adia a decisão. Quatro horas equilibram os dois."
         },
         {
-          "q": "Depois das 5 horas em Teste IPTV Grátis?",
-          "a": "O acesso expira sozinho, sem cobrança. Se gostou, veja os planos. Se precisava de mais tempo, compare em teste IPTV 24 horas vs 5 horas vs 72 horas."
+          "q": "Depois das 4 horas em Teste IPTV Grátis?",
+          "a": "O acesso expira sozinho, sem cobrança. Se gostou, veja os planos. Se precisava de mais tempo, compare em teste IPTV 24 horas vs 4 horas vs 72 horas."
         },
         {
           "q": "Quer testar antes de assinar em Teste IPTV Grátis?",
-          "a": "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos."
+          "a": "4 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos."
         }
       ]
     }

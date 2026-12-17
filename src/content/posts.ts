@@ -16,8 +16,8 @@ export const POSTS: BlogPost[] = [
   "slug": "como-pedir-teste-iptv-gratis",
   "title": "Como pedir teste IPTV grátis: guia passo a passo",
   "seoTitle": "Como pedir teste IPTV grátis: guia passo a passo | Blog Teste IPTV Grátis",
-  "description": "Aprenda como pedir teste IPTV grátis passo a passo: o que preparar, como pedir no WhatsApp, configurar Smarters ou XCIPTV e avaliar as 5 horas de teste.",
-  "lead": "Pedir um teste IPTV grátis deveria ser simples: você chama, recebe os dados e assiste. Na prática, muita gente trava na primeira etapa — não sabe o que dizer, qual app instalar ou o que testar nas poucas horas disponíveis. Este guia resolve isso, passo a passo, usando como exemplo o teste de 5 horas deste site, sem cartão e com ativação pelo WhatsApp.",
+  "description": "Aprenda como pedir teste IPTV grátis passo a passo: o que preparar, como pedir no WhatsApp, configurar Smarters ou XCIPTV e avaliar as 4 horas de teste.",
+  "lead": "Pedir um teste IPTV grátis deveria ser simples: você chama, recebe os dados e assiste. Na prática, muita gente trava na primeira etapa — não sabe o que dizer, qual app instalar ou o que testar nas poucas horas disponíveis. Este guia resolve isso, passo a passo, usando como exemplo o teste de 4 horas deste site, sem cartão e com ativação pelo WhatsApp.",
   "imageAlt": "Como pedir teste IPTV grátis: guia passo a passo | Teste IPTV Grátis",
   "date": "2026-11-28",
   "author": "Equipe Teste IPTV Grátis",
@@ -53,10 +53,10 @@ export const POSTS: BlogPost[] = [
     },
     {
       "id": "avaliar",
-      "heading": "Como avaliar o teste nas 5 horas",
+      "heading": "Como avaliar o teste nas 4 horas",
       "paragraphs": [
-        "Cinco horas parecem pouco, mas bastam para uma avaliação honesta — desde que você teste o que importa. Comece pelos canais ao vivo do seu dia a dia: eles abrem rápido? A imagem trava ao trocar de canal? Depois, abra um filme em Full HD ou 4K e assista por pelo menos vinte minutos, incluindo uma cena de ação, que exige mais da conexão. Em seguida, teste uma série e o guia de programação (EPG), que mostra o que está passando e o que vem a seguir. Se houver um jogo de futebol no período, assista a um trecho ao vivo: evento ao vivo é o teste mais exigente de todos e revela travamentos que um filme gravado não mostra.",
-        "Anote o que observou: horários de lentidão, canais que não abriram e se o app fechou sozinho. Se algo falhar, fale no WhatsApp durante o teste — suporte que responde rápido durante o teste é um bom sinal do suporte que você terá depois de assinar. E lembre-se: o objetivo do teste não é maratonar tudo em 5 horas, e sim responder a uma pergunta — “na minha internet, no meu aparelho, no meu horário, isso funciona bem?”"
+        "Quatro horas parecem pouco, mas bastam para uma avaliação honesta — desde que você teste o que importa. Comece pelos canais ao vivo do seu dia a dia: eles abrem rápido? A imagem trava ao trocar de canal? Depois, abra um filme em Full HD ou 4K e assista por pelo menos vinte minutos, incluindo uma cena de ação, que exige mais da conexão. Em seguida, teste uma série e o guia de programação (EPG), que mostra o que está passando e o que vem a seguir. Se houver um jogo de futebol no período, assista a um trecho ao vivo: evento ao vivo é o teste mais exigente de todos e revela travamentos que um filme gravado não mostra.",
+        "Anote o que observou: horários de lentidão, canais que não abriram e se o app fechou sozinho. Se algo falhar, fale no WhatsApp durante o teste — suporte que responde rápido durante o teste é um bom sinal do suporte que você terá depois de assinar. E lembre-se: o objetivo do teste não é maratonar tudo em 4 horas, e sim responder a uma pergunta — “na minha internet, no meu aparelho, no meu horário, isso funciona bem?”"
       ],
       "bullets": []
     },
@@ -73,7 +73,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre como pedir teste iptv grátis funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Antes de pedir: o que deixar pronto?",
@@ -81,7 +81,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -151,7 +151,7 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [
         "Existe gerador de teste IPTV que funciona? Alguns até entregam um login, mas o custo é seus dados — e muitas vezes o acesso já vem expirado ou instável. O teste com atendimento é mais seguro e mais rápido de resolver quando algo falha.",
         "Já dei meus dados num gerador. E agora? Não clique em links de mensagens que chegarem, não instale aplicativos indicados por esses sites e, se informou dados bancários, fale com o seu banco. Confirme as orientações de segurança com o seu banco.",
-        "O teste deste site usa gerador? Não. O teste de 5 horas é ativado pelo WhatsApp, com atendimento, sem cartão e sem formulário."
+        "O teste deste site usa gerador? Não. O teste de 4 horas é ativado pelo WhatsApp, com atendimento, sem cartão e sem formulário."
       ],
       "bullets": []
     },
@@ -167,7 +167,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre gerador teste iptv funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que é um gerador teste IPTV?",
@@ -175,7 +175,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -184,8 +184,8 @@ export const POSTS: BlogPost[] = [
   "slug": "teste-iptv-24-horas",
   "title": "Teste IPTV grátis 24 horas: quando vale a pena?",
   "seoTitle": "Teste IPTV grátis 24 horas: quando vale a pena? | Blog Teste IPTV Grátis",
-  "description": "Teste IPTV grátis 24 horas: entenda quando 5 horas bastam, quando um dia inteiro vale a pena e como comparar 5h, 24h e 72h antes de assinar.",
-  "lead": "Um dia inteiro de teste parece melhor que 5 horas — e às vezes é. Mas nem sempre: depende do que você precisa avaliar, em quantos aparelhos e em quantos horários diferentes.",
+  "description": "Teste IPTV grátis 24 horas: entenda quando 4 horas bastam, quando um dia inteiro vale a pena e como comparar 4h, 24h e 72h antes de assinar.",
+  "lead": "Um dia inteiro de teste parece melhor que 4 horas — e às vezes é. Mas nem sempre: depende do que você precisa avaliar, em quantos aparelhos e em quantos horários diferentes.",
   "imageAlt": "Teste IPTV grátis 24 horas: quando vale a pena? | Teste IPTV Grátis",
   "date": "2026-11-15",
   "author": "Equipe Teste IPTV Grátis",
@@ -194,10 +194,10 @@ export const POSTS: BlogPost[] = [
   "sections": [
     {
       "id": "6-vs-24",
-      "heading": "5 horas vs 24 horas: o que muda na prática",
+      "heading": "4 horas vs 24 horas: o que muda na prática",
       "paragraphs": [
-        "A diferença entre 6 e 24 horas de teste não é só o tempo: é quantos horários e quantos aparelhos você consegue avaliar. Em 5 horas, dá para testar bem um aparelho, no seu horário principal de uso, com os canais, filmes e séries do dia a dia. Em 24 horas, dá para testar a manhã, a tarde e a noite, em dois aparelhos diferentes, e incluir um evento ao vivo — um jogo, por exemplo.",
-        "O teste padrão deste site é de 5 horas, sem cartão e com ativação pelo WhatsApp. A opção de 24 horas existe como página do site (teste IPTV 24 horas) — O teste grátis dura 5 horas. Confirme no WhatsApp a disponibilidade para o seu aparelho ou modelo. Se a opção existir no momento do pedido, vale pedir quando você precisa de mais tempo de avaliação."
+        "A diferença entre 6 e 4 horas de teste não é só o tempo: é quantos horários e quantos aparelhos você consegue avaliar. Em 4 horas, dá para testar bem um aparelho, no seu horário principal de uso, com os canais, filmes e séries do dia a dia. Em 24 horas, dá para testar a manhã, a tarde e a noite, em dois aparelhos diferentes, e incluir um evento ao vivo — um jogo, por exemplo.",
+        "O teste padrão deste site é de 4 horas, sem cartão e com ativação pelo WhatsApp. A opção de 24 horas existe como página do site (teste IPTV 24 horas) — O teste grátis dura 4 horas. Confirme no WhatsApp a disponibilidade para o seu aparelho ou modelo. Se a opção existir no momento do pedido, vale pedir quando você precisa de mais tempo de avaliação."
       ],
       "bullets": []
     },
@@ -206,24 +206,24 @@ export const POSTS: BlogPost[] = [
       "heading": "Quando 24 horas valem a pena",
       "paragraphs": [
         "Vale a pena quando você quer testar em mais de um horário: a internet da sua casa se comporta de um jeito de manhã e de outro à noite, no horário de pico. Com 24 horas, você testa os dois e descobre se o serviço segura a noite, quando a rede é mais exigida.",
-        "Também vale quando há um evento ao vivo no dia seguinte — uma partida de futebol, por exemplo — e você quer ver o ao vivo com calma, sem correr contra o relógio das 5 horas. E vale para quem vai testar em dois aparelhos: Smart TV à noite e celular no dia seguinte, por exemplo."
+        "Também vale quando há um evento ao vivo no dia seguinte — uma partida de futebol, por exemplo — e você quer ver o ao vivo com calma, sem correr contra o relógio das 4 horas. E vale para quem vai testar em dois aparelhos: Smart TV à noite e celular no dia seguinte, por exemplo."
       ],
       "bullets": []
     },
     {
       "id": "quando-6",
-      "heading": "Quando 5 horas bastam",
+      "heading": "Quando 4 horas bastam",
       "paragraphs": [
-        "Cinco horas bastam para a maioria das pessoas. Em 5 horas dá para instalar o app, entrar com os dados, testar os canais do dia a dia, assistir a um filme por vinte minutos, conferir o guia de programação e testar um trecho ao vivo. É o roteiro completo de avaliação — e é o teste padrão deste site justamente por isso.",
-        "Cinco horas bastam também quando você já sabe o que vai testar: aparelho definido, app instalado antes do pedido e lista de canais pronta. O artigo como pedir teste IPTV grátis mostra como preparar esse roteiro antes de pedir."
+        "Quatro horas bastam para a maioria das pessoas. Em 4 horas dá para instalar o app, entrar com os dados, testar os canais do dia a dia, assistir a um filme por vinte minutos, conferir o guia de programação e testar um trecho ao vivo. É o roteiro completo de avaliação — e é o teste padrão deste site justamente por isso.",
+        "Quatro horas bastam também quando você já sabe o que vai testar: aparelho definido, app instalado antes do pedido e lista de canais pronta. O artigo como pedir teste IPTV grátis mostra como preparar esse roteiro antes de pedir."
       ],
       "bullets": []
     },
     {
       "id": "como-pedir",
-      "heading": "Como pedir o teste de 24 horas",
+      "heading": "Como pedir o teste grátis de 4 horas",
       "paragraphs": [
-        "O pedido é feito pelo WhatsApp, como o teste de 5 horas: chame, diga qual aparelho vai usar e pergunte pela opção de 24 horas. O teste grátis dura 5 horas. Se a opção estiver disponível, você recebe os mesmos dados de acesso — usuário, senha e servidor — e o passo a passo do seu aparelho.",
+        "O pedido é feito pelo WhatsApp, como o teste de 4 horas: chame, diga qual aparelho vai usar e pergunte pela opção de 24 horas. O teste grátis dura 4 horas. Se a opção estiver disponível, você recebe os mesmos dados de acesso — usuário, senha e servidor — e o passo a passo do seu aparelho.",
         "Não pague nada por um teste: nem “taxa de ativação”, nem cadastro de cartão. Um teste de verdade não precisa disso — e o artigo sobre gerador teste IPTV explica por que desconfiar de quem cobra para “liberar” um teste."
       ],
       "bullets": []
@@ -241,9 +241,9 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "O teste de 24 horas é grátis? O teste padrão do site é de 5 horas grátis, sem cartão. O teste grátis dura 5 horas.",
-        "Posso pedir o teste de 5 horas duas vezes? Não conte com isso: peça o teste quando tiver tempo de avaliar de verdade, com o app instalado e o roteiro pronto.",
-        "24 horas é sempre melhor que 6? Não. Se você já sabe o que testar, 5 horas bastam — e o teste mais curto evita que você deixe a avaliação para depois e perca o prazo."
+        "O teste grátis de 4 horas é grátis? O teste padrão do site é de 4 horas grátis, sem cartão. O teste grátis dura 4 horas.",
+        "Posso pedir o teste de 4 horas duas vezes? Não conte com isso: peça o teste quando tiver tempo de avaliar de verdade, com o app instalado e o roteiro pronto.",
+        "24 horas é sempre melhor que 6? Não. Se você já sabe o que testar, 4 horas bastam — e o teste mais curto evita que você deixe a avaliação para depois e perca o prazo."
       ],
       "bullets": []
     },
@@ -251,7 +251,7 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "Cinco horas avaliam bem um aparelho e um horário; 24 horas avaliam vários horários e aparelhos. Escolha pelo que você precisa testar — e peça o teste no horário em que você realmente assiste."
+        "Quatro horas avaliam bem um aparelho e um horário; 24 horas avaliam vários horários e aparelhos. Escolha pelo que você precisa testar — e peça o teste no horário em que você realmente assiste."
       ],
       "bullets": []
     }
@@ -259,26 +259,26 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv grátis 24 horas funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre horas vs 24 horas: o que muda na prática?",
-      "a": "A diferença entre 6 e 24 horas de teste não é só o tempo: é quantos horários e quantos aparelhos você consegue avaliar. Em 5 horas, dá para testar bem um aparelho, no seu horário principal de uso, com os canais, filmes e séries do dia a dia. Em 24 horas, dá pa..."
+      "a": "A diferença entre 6 e 4 horas de teste não é só o tempo: é quantos horários e quantos aparelhos você consegue avaliar. Em 4 horas, dá para testar bem um aparelho, no seu horário principal de uso, com os canais, filmes e séries do dia a dia. Em 24 horas, dá pa..."
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
 {
   "image": imgPost3,
   "slug": "teste-iptv-5-horas-o-que-testar",
-  "title": "Teste IPTV 5 horas: o que testar em cada hora",
-  "seoTitle": "Teste IPTV 5 horas: o que testar em cada hora | Blog Teste IPTV Grátis",
-  "description": "Teste IPTV 5 horas: um roteiro hora a hora para avaliar canais ao vivo, filmes, séries e o ao vivo — e decidir se vale assinar.",
-  "lead": "Cinco horas de teste passam rápido — a menos que você tenha um roteiro. Este artigo divide as 5 horas em blocos de avaliação, para você testar tudo o que importa e decidir com base no que viu na sua tela.",
-  "imageAlt": "Teste IPTV 5 horas: o que testar em cada hora | Teste IPTV Grátis",
+  "title": "Teste IPTV 4 horas: o que testar em cada hora",
+  "seoTitle": "Teste IPTV 4 horas: o que testar em cada hora | Blog Teste IPTV Grátis",
+  "description": "Teste IPTV 4 horas: um roteiro hora a hora para avaliar canais ao vivo, filmes, séries e o ao vivo — e decidir se vale assinar.",
+  "lead": "Quatro horas de teste passam rápido — a menos que você tenha um roteiro. Este artigo divide as 4 horas em blocos de avaliação, para você testar tudo o que importa e decidir com base no que viu na sua tela.",
+  "imageAlt": "Teste IPTV 4 horas: o que testar em cada hora | Teste IPTV Grátis",
   "date": "2026-11-08",
   "author": "Equipe Teste IPTV Grátis",
   "readTime": "3 min",
@@ -318,7 +318,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "id": "decisao",
-      "heading": "Depois das 5 horas: como decidir",
+      "heading": "Depois das 4 horas: como decidir",
       "paragraphs": [
         "Com o roteiro cumprido, a decisão é simples: o serviço funcionou bem nos seus canais, no seu aparelho e no seu horário? Se sim, escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — em Planos. Se não, o teste expira sozinho, sem cobrança, e você decide com base no que viu — não numa promessa."
       ],
@@ -328,9 +328,9 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "5 horas bastam para avaliar? Sim, com roteiro: canais ao vivo, filme, série, guia de programação e um trecho ao vivo cobrem tudo o que importa.",
-        "E se o teste acabar no meio de um jogo? Peça o teste de forma que as 5 horas cubram o evento: se o jogo é às 21h, peça o teste no fim da tarde.",
-        "Posso estender o teste? O teste grátis dura 5 horas."
+        "4 horas bastam para avaliar? Sim, com roteiro: canais ao vivo, filme, série, guia de programação e um trecho ao vivo cobrem tudo o que importa.",
+        "E se o teste acabar no meio de um jogo? Peça o teste de forma que as 4 horas cubram o evento: se o jogo é às 21h, peça o teste no fim da tarde.",
+        "Posso estender o teste? O teste grátis dura 4 horas."
       ],
       "bullets": []
     },
@@ -338,15 +338,15 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "Cinco horas com roteiro valem mais que um dia inteiro sem rumo. Prepare o app, anote o que testar e avalie nos seus horários — a decisão depois é consequência."
+        "Quatro horas com roteiro valem mais que um dia inteiro sem rumo. Prepare o app, anote o que testar e avalie nos seus horários — a decisão depois é consequência."
       ],
       "bullets": []
     }
   ],
   "faq": [
     {
-      "q": "Este guia sobre teste iptv 5 horas funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "q": "Este guia sobre teste iptv 4 horas funciona com Teste IPTV Grátis?",
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Antes do relógio começar: o preparo?",
@@ -354,7 +354,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -429,7 +429,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv grátis é seguro? funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre A resposta curta: depende de onde você pede?",
@@ -437,7 +437,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -458,7 +458,7 @@ export const POSTS: BlogPost[] = [
       "id": "instalar",
       "heading": "Instalando o app no Android e no iPhone",
       "paragraphs": [
-        "No Android, abra a Play Store e busque por IPTV Smarters Pro ou XCIPTV Player; no iPhone, busque na App Store. Instale o app antes de pedir o teste — assim, o tempo das 5 horas não é gasto com instalação. Baixe sempre da loja oficial: nunca por link enviado por desconhecidos."
+        "No Android, abra a Play Store e busque por IPTV Smarters Pro ou XCIPTV Player; no iPhone, busque na App Store. Instale o app antes de pedir o teste — assim, o tempo das 4 horas não é gasto com instalação. Baixe sempre da loja oficial: nunca por link enviado por desconhecidos."
       ],
       "bullets": []
     },
@@ -508,15 +508,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv grátis no celular funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Instalando o app no Android e no iPhone?",
-      "a": "No Android, abra a Play Store e busque por IPTV Smarters Pro ou XCIPTV Player; no iPhone, busque na App Store. Instale o app antes de pedir o teste — assim, o tempo das 5 horas não é gasto com instalação. Baixe sempre da loja oficial: nunca por link enviado po..."
+      "a": "No Android, abra a Play Store e busque por IPTV Smarters Pro ou XCIPTV Player; no iPhone, busque na App Store. Instale o app antes de pedir o teste — assim, o tempo das 4 horas não é gasto com instalação. Baixe sempre da loja oficial: nunca por link enviado po..."
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -537,7 +537,7 @@ export const POSTS: BlogPost[] = [
       "id": "como-funciona",
       "heading": "Como funciona o teste sem cartão",
       "paragraphs": [
-        "Você chama no WhatsApp, informa o aparelho que vai usar e o app instalado — Smarters ou XCIPTV — e recebe os dados de acesso: usuário, senha e endereço do servidor. Nada de formulário, nada de cadastro de pagamento, nada de “taxa de ativação”. O teste dura 5 horas e expira sozinho: se você não assinar, nada é cobrado e nada precisa ser cancelado."
+        "Você chama no WhatsApp, informa o aparelho que vai usar e o app instalado — Smarters ou XCIPTV — e recebe os dados de acesso: usuário, senha e endereço do servidor. Nada de formulário, nada de cadastro de pagamento, nada de “taxa de ativação”. O teste dura 4 horas e expira sozinho: se você não assinar, nada é cobrado e nada precisa ser cancelado."
       ],
       "bullets": []
     },
@@ -575,7 +575,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Perguntas frequentes",
       "paragraphs": [
         "Preciso criar conta para pedir o teste? Não. O pedido é feito pelo WhatsApp, sem cadastro e sem cartão.",
-        "Se eu não assinar, preciso cancelar alguma coisa? Não. O teste expira sozinho depois de 5 horas, sem cobrança.",
+        "Se eu não assinar, preciso cancelar alguma coisa? Não. O teste expira sozinho depois de 4 horas, sem cobrança.",
         "Posso pedir o teste sem cartão em qualquer aparelho? Sim: Smart TV, TV Box, celular, computador — o teste é o mesmo, com os mesmos dados de acesso."
       ],
       "bullets": []
@@ -592,15 +592,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv grátis sem cartão funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Como funciona o teste sem cartão?",
-      "a": "Você chama no WhatsApp, informa o aparelho que vai usar e o app instalado — Smarters ou XCIPTV — e recebe os dados de acesso: usuário, senha e endereço do servidor. Nada de formulário, nada de cadastro de pagamento, nada de “taxa de ativação”. O teste dura 5 h..."
+      "a": "Você chama no WhatsApp, informa o aparelho que vai usar e o app instalado — Smarters ou XCIPTV — e recebe os dados de acesso: usuário, senha e endereço do servidor. Nada de formulário, nada de cadastro de pagamento, nada de “taxa de ativação”. O teste dura 4 h..."
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -679,7 +679,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv grátis travando? o que verificar funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Primeiro: é o teste ou é a sua internet??",
@@ -687,7 +687,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -771,7 +771,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv na smart tv funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Smart TV Samsung: passo a passo?",
@@ -779,7 +779,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -835,8 +835,8 @@ export const POSTS: BlogPost[] = [
       "id": "veredito",
       "heading": "Veredito: qual escolher para o teste",
       "paragraphs": [
-        "Comece pelo Smarters se você nunca usou IPTV, se vai testar na Smart TV ou se quer a configuração mais rápida. Experimente o XCIPTV se você já conhece IPTV, se prefere outra forma de navegar ou se o Smarters não estiver disponível na loja do seu aparelho. E, se tiver tempo no teste de 5 horas, teste os dois com o mesmo login: é a comparação mais honesta que existe, porque o serviço, a internet e o aparelho são os mesmos — só muda o app. No fim, o melhor app é o que some da sua frente e deixa você assistir sem pensar nele.",
-        "Qualquer que seja a escolha, o passo anterior é o mesmo: peça o teste IPTV grátis de 5 horas pelo WhatsApp, receba os dados e entre com eles no app escolhido. E se quiser o roteiro completo do pedido, leia como pedir teste IPTV grátis."
+        "Comece pelo Smarters se você nunca usou IPTV, se vai testar na Smart TV ou se quer a configuração mais rápida. Experimente o XCIPTV se você já conhece IPTV, se prefere outra forma de navegar ou se o Smarters não estiver disponível na loja do seu aparelho. E, se tiver tempo no teste de 4 horas, teste os dois com o mesmo login: é a comparação mais honesta que existe, porque o serviço, a internet e o aparelho são os mesmos — só muda o app. No fim, o melhor app é o que some da sua frente e deixa você assistir sem pensar nele.",
+        "Qualquer que seja a escolha, o passo anterior é o mesmo: peça o teste IPTV grátis de 4 horas pelo WhatsApp, receba os dados e entre com eles no app escolhido. E se quiser o roteiro completo do pedido, leia como pedir teste IPTV grátis."
       ],
       "bullets": []
     }
@@ -844,7 +844,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre teste iptv smarters ou xciptv funciona com Teste IPTV Grátis?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Teste IPTV Grátis, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que são Smarters e XCIPTV?",
@@ -852,7 +852,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Teste IPTV Grátis?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
